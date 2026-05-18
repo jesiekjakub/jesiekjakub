@@ -63,7 +63,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/jesiekjakub/crack-detection">Weakly-Supervised Crack Segmentation</a></h3>
+      <h3>🧠 <a href="https://github.com/jakubradziejewski/crack-detection">Weakly-Supervised Crack Segmentation</a></h3>
       <ul>
         <li>Eliminated the need for expensive pixel-level annotations by mining Grad-CAM++ attention from a dilated ResNet-34 classifier trained on cheap image-level labels — using only crack/no-crack filenames to bootstrap pixel-accurate masks.</li>
         <li>Built a two-stage pipeline: classifier-derived pseudo-masks supervise a lightweight U-Net that snaps coarse attention to true crack edges; an F1-optimized confidence gate prevents low-quality CAMs from contaminating training data.</li>
@@ -101,7 +101,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/jesiekjakub/wikipedia_recommending_system">Wikipedia Article Recommender</a></h3>
+      <h3>📚 <a href="https://github.com/jakubradziejewski/wikipedia_recommending_system">Wikipedia Article Recommender</a></h3>
       <p>Content-based Wikipedia recommender: a Scrapy crawler builds the corpus, scikit-learn TF-IDF with NLTK POS-aware lemmatization drives cosine-similarity ranking, and three query strategies plus per-term contribution scores make every suggestion explainable.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -154,7 +154,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/jesiekjakub/students_performance_analysis">Student Habits vs. Academic Performance</a></h3>
+      <h3>🎓 <a href="https://github.com/jakubradziejewski/students_performance_analysis">Student Habits vs. Academic Performance</a></h3>
       <p>Classical-ML study predicting ordinal grades from study-habit data: five scikit-learn classifiers benchmarked under cross-validation with a PCA variant, paired with a deployed Shiny companion dashboard.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
