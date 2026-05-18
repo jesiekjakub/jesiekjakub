@@ -134,7 +134,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/jesiekjakub/EDA_dashboard">Student Habits — EDA Dashboard</a></h3>
-      <p>Live deployed R Shiny dashboard with bslib theming and Plotly charts for exploring the study-habits dataset — reactive filters, three analytical tabs, full-screen toggles, containerised with Docker. Live at <a href="https://jakubjesiek.shinyapps.io/EDA_dashboard/">jakubjesiek.shinyapps.io</a>.</p>
+      <p>R Shiny dashboard with bslib theming and Plotly charts for exploring the study-habits dataset — reactive filters, three analytical tabs, full-screen toggles, containerised with Docker.</p>
       <p>
         <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
         <img src="https://img.shields.io/badge/Shiny-1A1A1A?style=flat-square&logoColor=white" alt="Shiny" />
