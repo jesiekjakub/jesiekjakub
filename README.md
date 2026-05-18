@@ -123,7 +123,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/jesiekjakub/DA6-Decision-Analysis">Decision Analysis Portfolio</a></h3>
+      <h3>🏛️ <a href="https://github.com/jesiekjakub/DA6_Decision_Analysis">Decision Analysis Portfolio</a></h3>
       <p>Three multi-criteria decision-analysis case studies on European quality-of-life data — UTA, AHP, PROMETHEE, and ELECTRE Tri-B implemented from scratch with NumPy and PuLP, no off-the-shelf MCDA library.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
