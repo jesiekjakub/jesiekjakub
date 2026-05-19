@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <em>Equally drawn to entrepreneurship and equity markets — an active investor with above-average returns — and most engaged when modern AI meets a real business case-study.</em>
+  <em>Equally drawn to entrepreneurship and equity markets — an active investor with above-average returns — and most engaged when modern AI meets real businesses.</em>
 </p>
 
 ---
